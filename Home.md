@@ -1,1 +1,1 @@
-Welcome to the grape-route-helpers wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the grape-route-helpers wiki!
